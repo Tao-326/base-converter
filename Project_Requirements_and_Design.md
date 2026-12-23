@@ -335,7 +335,7 @@ python tests/gui_smoke_test.py    # 19 个检查项全部通过
 - `feature/wangziyun-conv`：王子运的功能分支。
 - `feature/wangyida-conv`：王一达的功能分支。
 - `feature/dangchaofan-tests`：党超凡的测试与文档分支。
-- `conflict/xuhao-note`、`conflict/wangziyun-note`：冲突演练专用分支。
+- `conflict/xuhao-note`、`conflict/wangyida-note`：冲突演练专用分支。
 
 **提交信息格式：**
 
@@ -394,7 +394,7 @@ python tests/gui_smoke_test.py    # 19 个检查项全部通过
 | 1. 需求与设计 | 选题讨论、分工、编写需求与设计文档、提交老师审核 | 全组，组长汇总 | 本文件 |
 | 2. 核心开发 | 三位同学编写转换模块；组长编写界面、主流程和输入校验 | 组长、徐浩、王子运、王一达 | 源代码与首次 PR |
 | 3. 测试 | 编写自动化测试和界面测试，运行截图，记录问题 | 党超凡 | 测试文件、截图、测试记录 |
-| 4. 集成与冲突演练 | 审查并合并 PR，完成一次合并冲突演练 | 组长、徐浩、王子运 | 合并记录、冲突记录 |
+| 4. 集成与冲突演练 | 审查并合并 PR，完成一次合并冲突演练 | 组长、徐浩、王一达 | 合并记录、冲突记录 |
 | 5. 文档与交付 | 完善 README、设计文档、AI 记录，检查交付物，准备课堂演示 | 全组 | 完整仓库与演示讲稿 |
 
 ### 7.2 风险与应对
