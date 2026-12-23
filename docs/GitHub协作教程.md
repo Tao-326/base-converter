@@ -257,7 +257,7 @@
 
 ## 6. 第 4 阶段：合并冲突演练
 
-课程要求“人为制造一次合并冲突并解决”。我们让**徐浩**和**王子运**同时修改 `main.py` 中的同一行 `PROJECT_NOTE`。
+课程要求“人为制造一次合并冲突并解决”。我们让**徐浩**和**王一达**同时修改 `main.py` 中的同一行 `PROJECT_NOTE`。
 
 > 冲突演练必须在前面所有 PR 都合并、`main` 内容完整之后进行。
 
@@ -289,33 +289,33 @@ PROJECT_NOTE = "版本：v1.0 ｜ 说明：初始版本"
      ```
    - 保存文件（`Ctrl + S`），回到 GitHub Desktop，填写提交说明 `徐浩：修改项目说明`，点击 **Commit to conflict/xuhao-note**，再点击 **Publish branch**。
    - 到 GitHub 网页上为该分支发起 PR。
-2. **王子运**：同样新建分支 `conflict/wangziyun-note`，把同一行改成：
+2. **王一达**：同样新建分支 `conflict/wangyida-note`，把同一行改成：
    ```python
-   PROJECT_NOTE = "版本：v1.1 ｜ 说明：初始版本（王子运：十六进制余数显示字母）"
+   PROJECT_NOTE = "版本：v1.1 ｜ 说明：初始版本（王一达：补充按权展开步骤说明）"
    ```
    提交、发布分支，并发起 PR。
-3. **组长**先合并其中一个人的 PR（例如徐浩的）。这时王子运的 PR 页面会显示冲突。
+3. **组长**先合并其中一个人的 PR（例如徐浩的）。这时王一达的 PR 页面会显示冲突。
 
 **在本地解决冲突**
 
-1. 王子运在 GitHub Desktop 中切换到自己的分支 `conflict/wangziyun-note`。
+1. 王一达在 GitHub Desktop 中切换到自己的分支 `conflict/wangyida-note`。
 2. 点击 **Fetch origin**，然后使用 **Branch → Update from main**（有的版本显示为 **Merge into current branch** → 选择 `main`）。此时会出现冲突提示。
 3. 点击 **Open in Visual Studio Code**。
 4. 打开 `main.py`，会看到类似下面的标记：
    ```text
    <<<<<<< HEAD
-   PROJECT_NOTE = "版本：v1.1 ｜ 说明：初始版本（王子运：十六进制余数显示字母）"
+   PROJECT_NOTE = "版本：v1.1 ｜ 说明：初始版本（王一达：补充按权展开步骤说明）"
    =======
    PROJECT_NOTE = "版本：v1.1 ｜ 说明：初始版本（徐浩：完善步骤区滚动提示）"
    >>>>>>> origin/main
    ```
    **把三行标记删掉**，改写成保留双方修改的一行：
    ```python
-   PROJECT_NOTE = "版本：v1.1 ｜ 说明：初始版本（徐浩：完善步骤区滚动提示；王子运：十六进制余数显示字母）"
+   PROJECT_NOTE = "版本：v1.1 ｜ 说明：初始版本（徐浩：完善步骤区滚动提示；王一达：补充按权展开步骤说明）"
    ```
 5. 保存文件。在 VS Code 左侧的源代码管理图标（三个圆点连成的分支）里，暂存 `main.py`，填写提交说明 `merge: 合并 main 并保留双方修改`，点击提交。
 6. 回到 GitHub Desktop 点击 **Push origin**，把解决结果推送到 GitHub。
-7. 组长刷新王子运的 PR，确认冲突已消失，点击合并。
+7. 组长刷新王一达的 PR，确认冲突已消失，点击合并。
 8. **截图留证**：冲突标记界面、解决后的代码、两个 PR 合并成功的页面各截一张图，保存到 `docs/screenshots/conflict/`（仓库里已经有这个文件夹，里面有 `说明.md`）。
 
 #### 方式 B：只用浏览器（装软件有困难时用这个）
@@ -334,7 +334,7 @@ PROJECT_NOTE = "版本：v1.0 ｜ 说明：初始版本"
 2. 打开 `docs/冲突演练记录.md`，按里面的表格填写：时间、参与人、分支、冲突文件、双方改动、解决结果、截图文件名。
 3. 上传 `docs/screenshots/conflict/` 下的截图。
 4. 提交 PR 并合并。
-5. 保留 `conflict/xuhao-note`、`conflict/wangziyun-note` 两个分支，不要删除。
+5. 保留 `conflict/xuhao-note`、`conflict/wangyida-note` 两个分支，不要删除。
 
 ---
 
