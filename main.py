@@ -22,7 +22,7 @@ import converter_wangziyun
 import converter_xuhao
 
 # 项目协作信息（冲突演练时，两位同学会同时修改下面这一行）
-PROJECT_NOTE = "版本：v1.0 ｜ 说明：初始版本"
+PROJECT_NOTE="版本:v1.1|说明:初始版本(王一达:补充按权展开步骤说明)”
 
 # 每种进制允许输入哪些字符（十六进制同时接受大小写）
 ALLOWED_CHARS = {
