@@ -312,6 +312,7 @@ python tests/gui_smoke_test.py    # 19 个检查项全部通过
 
 - [tests/测试用例与结果.md](tests/测试用例与结果.md)
 - 运行截图保存在 `docs/screenshots/` 文件夹。
+- 测试复核结果保存在`docs/screenshots/` 文件夹。
 
 ## 六、团队分工与协作
 
